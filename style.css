@@ -1,0 +1,30 @@
+body{
+background-color:rgb(22, 21, 21);
+font-family:Arial;
+}
+.card{
+width:200px;
+background-color:white;
+margin:50px auto;
+padding:15px;
+border: 1px solid lightgrey;
+border-radius:20px;
+box-shadow :o 4px 8px gray;
+}
+.card img{
+width:100%;
+border-radius:15px;
+}
+.card h2 {
+	color:black;
+}s
+.card p{
+	color:black;
+	font-size:18px;}
+button{
+background-color:lightgreen;
+color: white;
+padding:10px 20px;
+border:none;
+border-radius:10px;
+}

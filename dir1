@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial;
+    background-color: white;
+    width: 300px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+#home{
+      background-color:lightcoral;
+}
+
+#gallery{
+      background-color:green;
+}
+
+#contact{
+      background-color:rgb(124, 124, 252);
+}
+
+
+#nav {
+    text-align: centre;
+    background: transparent;
+    border: none;
+}
+
+a {
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    background-color: blue;
+}
+
+div {
+    background-color: rgb(228, 234, 227);
+    padding: 10px;
+    margin-top: 15px;
+    border: 1px solid wheat;
+}
+
+#home h2 { color: red; }
+#gallery h2 { color: rgb(1, 43, 1); }
+#contact h2 { color: blue; }
+
+
+img {
+    width: 60px;
+    height: 60px;}
